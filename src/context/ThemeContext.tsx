@@ -22,6 +22,8 @@ function applyTheme(theme: Theme) {
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => {
     try {
+      const q = new URLSearchParams(window.location.search).get('theme');
+      if (q === 'dark' || q === 'light') return q;
       const saved = window.localStorage.getItem(STORAGE_KEY);
       if (saved === 'dark' || saved === 'light') return saved;
     } catch {

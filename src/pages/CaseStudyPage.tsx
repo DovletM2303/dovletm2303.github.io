@@ -135,7 +135,7 @@ export function CaseStudyPage({ kind }: CaseStudyPageProps) {
 
       {/* Hero visual frame */}
       <div className="mt-10">
-        <ProjectFrame slug={study.slug} />
+        <ProjectFrame slug={study.slug} interactive />
       </div>
 
       {/* Narrative sections */}

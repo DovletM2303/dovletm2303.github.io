@@ -22,7 +22,11 @@ export default function App() {
       <LanguageProvider>
         <BrowserRouter>
           <ScrollToTop />
-          <div className="flex min-h-screen flex-col">
+          <div className="relative flex min-h-screen flex-col">
+            <div
+              className="bg-paper-grain no-print pointer-events-none fixed inset-0 z-50"
+              aria-hidden="true"
+            />
             <Header />
             <div className="flex-1">
               <Routes>
