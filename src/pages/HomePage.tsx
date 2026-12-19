@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Check, Copy, FileText } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check, Copy, Download, FileText } from 'lucide-react';
 import {
   EDUCATION,
   ENGINEERING_PROJECTS,
@@ -190,18 +190,33 @@ export function HomePage() {
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </Link>
 
-                      {project.links[0] && (
-                        <a
-                          href={project.links[0].url}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="inline-flex items-center gap-1 text-sm font-medium transition-colors hover:underline"
-                          style={{ color: 'var(--ink)' }}
-                        >
-                          <span>{t.sections.sourceCode}</span>
-                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                        </a>
-                      )}
+                      {project.links.map((link) => {
+                        const isDownload = link.url.includes('/releases/latest/download/');
+                        return (
+                          <a
+                            key={link.url}
+                            href={link.url}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-1.5 text-sm font-medium transition-colors hover:underline"
+                            style={{ color: isDownload ? 'var(--accent)' : 'var(--ink)' }}
+                          >
+                            {isDownload ? (
+                              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                            ) : null}
+                            <span>
+                              {isDownload
+                                ? lang === 'tr'
+                                  ? 'v1.0.2 İndir'
+                                  : 'Download v1.0.2'
+                                : t.sections.sourceCode}
+                            </span>
+                            {!isDownload && (
+                              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                            )}
+                          </a>
+                        );
+                      })}
                     </div>
                   </div>
 

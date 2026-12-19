@@ -357,7 +357,7 @@ const EN_DATA = {
       role: 'Creator &amp; Desktop Systems Engineer',
       date: '2026',
       bullets: [
-        'Architected a hybrid desktop PDF suite (v1.0.2) pairing an Electron + React + Zustand interface with a local Python + FastAPI sidecar engine for private offline processing.',
+        'Architected a hybrid desktop PDF suite (v1.0.2) pairing an Electron + React + Zustand interface with a local Python + FastAPI sidecar engine for private offline processing (<a class="link-accent" href="https://github.com/DovletM2303/dm-pdf-editor">github.com/DovletM2303/dm-pdf-editor</a>).',
         'Packaged Windows NSIS and portable builds with electron-builder and established the DM desktop Slate &amp; Indigo visual system.',
       ],
     },
@@ -474,7 +474,7 @@ const TR_DATA = {
       role: 'Geliştirici ve Masaüstü Sistem Mühendisi',
       date: '2026',
       bullets: [
-        'Electron + React + Zustand arayüzünü yerel Python + FastAPI yan süreciyle eşleştiren çevrimdışı öncelikli hibrit masaüstü PDF uygulamasını (v1.0.2) tasarlayıp geliştirdim.',
+        'Electron + React + Zustand arayüzünü yerel Python + FastAPI yan süreciyle eşleştiren çevrimdışı öncelikli hibrit masaüstü PDF uygulamasını (v1.0.2) tasarlayıp geliştirdim (<a class="link-accent" href="https://github.com/DovletM2303/dm-pdf-editor">github.com/DovletM2303/dm-pdf-editor</a>).',
         'electron-builder ile Windows NSIS ve taşınabilir sürümlerini paketledim; DM masaüstü Slate ve Indigo görsel sistemini tanımladım.',
       ],
     },

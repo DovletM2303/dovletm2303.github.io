@@ -561,8 +561,8 @@ export const CASE_STUDIES: CaseStudy[] = [
       tr: 'Masaüstü Uygulaması',
     },
     status: {
-      en: 'v1.0.2 · Desktop Build',
-      tr: 'v1.0.2 · Masaüstü Sürümü',
+      en: 'v1.0.2 · Public on GitHub',
+      tr: 'v1.0.2 · GitHub’da Açık Kaynak',
     },
     stack: [
       'Electron',
@@ -575,7 +575,19 @@ export const CASE_STUDIES: CaseStudy[] = [
       'FastAPI',
       'electron-builder',
     ],
-    links: [],
+    links: [
+      {
+        label: { en: 'View on GitHub', tr: 'GitHub’da görüntüle' },
+        url: 'https://github.com/DovletM2303/dm-pdf-editor',
+      },
+      {
+        label: {
+          en: 'Download Windows Installer (v1.0.2)',
+          tr: 'Windows Kurulumunu İndir (v1.0.2)',
+        },
+        url: 'https://github.com/DovletM2303/dm-pdf-editor/releases/latest/download/DM.PDF.Editor.Setup.1.0.2.exe',
+      },
+    ],
     overview: {
       en: 'DM PDF Editor is an offline-first desktop PDF workstation designed for reliable local document editing without subscriptions or cloud transfers. It establishes the original visual standard for the DM desktop app series (Palette A — Slate & Indigo).',
       tr: 'DM PDF Editor, abonelik veya bulut aktarımı gerektirmeden güvenilir yerel belge düzenleme için geliştirilen çevrimdışı öncelikli bir masaüstü PDF çalışma ortamıdır. DM masaüstü uygulama serisinin özgün görsel standardını (Palet A — Slate ve Indigo) belirler.',
