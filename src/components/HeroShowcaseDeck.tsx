@@ -29,22 +29,22 @@ export function HeroShowcaseDeck() {
       {/* Stacked physical depth back-cards */}
       <div
         aria-hidden="true"
-        className="absolute inset-x-6 -top-1 bottom-14 rounded-2xl border transition-transform duration-300"
+        className="absolute inset-x-6 -top-1 bottom-14 rounded-2xl border shadow-sm transition-transform duration-300"
         style={{
           backgroundColor: 'var(--bg-subtle)',
-          borderColor: 'var(--border)',
-          transform: 'rotate(-2.4deg) translateY(-6px)',
-          opacity: 0.72,
+          borderColor: 'var(--border-strong)',
+          transform: 'rotate(-2.8deg) translateY(-7px)',
+          opacity: 0.9,
         }}
       />
       <div
         aria-hidden="true"
-        className="absolute inset-x-3 top-1 bottom-12 rounded-2xl border transition-transform duration-300"
+        className="absolute inset-x-3 top-1 bottom-12 rounded-2xl border shadow-sm transition-transform duration-300"
         style={{
           backgroundColor: 'var(--surface)',
-          borderColor: 'var(--border)',
-          transform: 'rotate(1.6deg) translateY(-2px)',
-          opacity: 0.85,
+          borderColor: 'var(--border-strong)',
+          transform: 'rotate(1.8deg) translateY(-2px)',
+          opacity: 0.94,
         }}
       />
 
@@ -124,9 +124,9 @@ export function HeroShowcaseDeck() {
               onClick={() => setActiveIndex(index)}
               className="cursor-pointer truncate rounded-lg border px-2.5 py-2 text-xs font-medium transition-colors"
               style={{
-                backgroundColor: isSelected ? 'var(--surface-elevated)' : 'transparent',
-                borderColor: isSelected ? 'var(--accent)' : 'var(--border)',
-                color: isSelected ? 'var(--ink)' : 'var(--ink-subtle)',
+                backgroundColor: isSelected ? 'var(--ink)' : 'var(--surface)',
+                borderColor: isSelected ? 'var(--ink)' : 'var(--border-strong)',
+                color: isSelected ? 'var(--bg)' : 'var(--ink-muted)',
               }}
             >
               {DECK_LABELS[study.slug]?.[lang] ?? study.title[lang]}

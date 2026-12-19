@@ -2,24 +2,24 @@
 
 :root {
   color-scheme: light;
-  --bg: #f5f1e9;
-  --bg-subtle: #eae3d6;
-  --surface: #fffdf9;
-  --surface-elevated: #ffffff;
-  --ink: #191714;
-  --ink-muted: #575148;
-  --ink-subtle: #787066;
-  --accent: #b8472a;
-  --accent-hover: #9b3920;
-  --accent-soft: rgba(184, 71, 42, 0.1);
-  --border: rgba(25, 23, 20, 0.11);
-  --border-strong: rgba(25, 23, 20, 0.22);
-  --grid-line: rgba(25, 23, 20, 0.05);
-  --spotlight: rgba(184, 71, 42, 0.085);
-  --spotlight-secondary: rgba(214, 168, 120, 0.12);
-  --card-highlight: rgba(255, 255, 255, 0.9);
-  --shadow-card: 0 1px 2px rgba(25, 23, 20, 0.045), 0 10px 26px -14px rgba(25, 23, 20, 0.1);
-  --shadow-card-hover: 0 4px 10px rgba(25, 23, 20, 0.06), 0 24px 48px -18px rgba(25, 23, 20, 0.17);
+  --bg: #efe9de;
+  --bg-subtle: #e4dbcc;
+  --surface: #ffffff;
+  --surface-elevated: #fffdf9;
+  --ink: #171411;
+  --ink-muted: #4e473e;
+  --ink-subtle: #70675b;
+  --accent: #c24627;
+  --accent-hover: #a3371b;
+  --accent-soft: rgba(194, 70, 39, 0.12);
+  --border: rgba(23, 20, 17, 0.13);
+  --border-strong: rgba(23, 20, 17, 0.26);
+  --grid-line: rgba(23, 20, 17, 0.072);
+  --spotlight: rgba(212, 96, 52, 0.17);
+  --spotlight-secondary: rgba(226, 168, 98, 0.19);
+  --card-highlight: rgba(255, 255, 255, 0.95);
+  --shadow-card: 0 1px 2px rgba(23, 20, 17, 0.06), 0 12px 28px -12px rgba(23, 20, 17, 0.14);
+  --shadow-card-hover: 0 4px 12px rgba(23, 20, 17, 0.08), 0 26px 50px -16px rgba(23, 20, 17, 0.22);
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -134,9 +134,13 @@
   /* Contrasting editorial section band for Research & R&D */
   .research-band {
     background-color: var(--bg-subtle);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    background-image: radial-gradient(ellipse 70% 60% at 85% 15%, var(--spotlight), transparent 72%);
+    border-top: 1px solid var(--border-strong);
+    border-bottom: 1px solid var(--border-strong);
+    background-image:
+      radial-gradient(ellipse 70% 60% at 85% 15%, var(--spotlight), transparent 72%),
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: auto, 44px 44px, 44px 44px;
   }
 
   .surface-card {

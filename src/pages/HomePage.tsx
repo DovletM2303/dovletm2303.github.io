@@ -232,15 +232,12 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-            {RESEARCH_PROJECTS.map((item, idx) => (
-              <TactileCard
-                key={item.slug}
-                className={idx === 0 ? 'lg:col-span-7' : 'lg:col-span-5'}
-              >
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+            {RESEARCH_PROJECTS.map((item) => (
+              <TactileCard key={item.slug}>
                 <article className="surface-card flex h-full flex-col rounded-2xl p-5 sm:p-6">
                   <Link to={`/research/${item.slug}`} className="block overflow-hidden rounded-xl">
-                    <ProjectFrame slug={item.slug} compact={idx === 1} />
+                    <ProjectFrame slug={item.slug} compact />
                   </Link>
 
                   <div className="mt-6 flex flex-1 flex-col">
@@ -272,7 +269,7 @@ export function HomePage() {
                     )}
 
                     <div className="mt-4 flex flex-wrap gap-1.5">
-                      {item.stack.slice(0, idx === 0 ? 6 : 4).map((tech) => (
+                      {item.stack.slice(0, 5).map((tech) => (
                         <span key={tech} className="tech-chip">
                           {tech}
                         </span>
@@ -330,7 +327,11 @@ export function HomePage() {
         {/* Typographic milestone strip */}
         <div className="mb-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {highlights.map((item) => (
-            <div key={item.value} className="surface-card rounded-2xl p-5">
+            <div
+              key={item.value}
+              className="surface-card rounded-2xl border-t-2 p-5"
+              style={{ borderTopColor: 'var(--accent)' }}
+            >
               <div className="font-display text-xl font-medium sm:text-2xl" style={{ color: 'var(--ink)' }}>
                 {item.value}
               </div>

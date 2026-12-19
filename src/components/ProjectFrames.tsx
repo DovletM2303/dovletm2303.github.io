@@ -485,29 +485,27 @@ function DmPdfEditorFrame({ compact, interactive }: { compact: boolean; interact
 }
 
 function TubitakUavFrame({ compact }: { compact: boolean }) {
-  const { theme } = useTheme();
-  const isDark = theme === 'dark';
-
-  const bg = isDark ? '#181512' : '#efe9de';
-  const grid = isDark ? 'rgba(245,239,230,0.08)' : 'rgba(25,23,20,0.09)';
-  const ink = isDark ? '#f5efe6' : '#191714';
-  const muted = isDark ? 'rgba(245,239,230,0.6)' : 'rgba(25,23,20,0.58)';
-  const accent = isDark ? '#e46d43' : '#b8472a';
+  // Always styled as a crisp obsidian avionics instrument viewport in both themes
+  const bg = '#1A1613';
+  const grid = 'rgba(245,239,230,0.085)';
+  const ink = '#f5efe6';
+  const muted = 'rgba(245,239,230,0.6)';
+  const accent = '#e46d43';
 
   return (
     <div
       className={`relative w-full overflow-hidden rounded-xl border ${compact ? 'aspect-[16/10]' : 'aspect-[16/9]'}`}
       style={{
         backgroundColor: bg,
-        borderColor: isDark ? 'rgba(245,239,230,0.11)' : 'rgba(25,23,20,0.11)',
+        borderColor: 'rgba(23,20,17,0.22)',
       }}
       aria-hidden="true"
     >
       <svg viewBox="0 0 640 360" className="h-full w-full">
         <defs>
           <radialGradient id="thermalGlow" cx="52%" cy="54%" r="38%">
-            <stop offset="0%" stopColor={accent} stopOpacity={isDark ? '0.4' : '0.28'} />
-            <stop offset="55%" stopColor={accent} stopOpacity={isDark ? '0.14' : '0.1'} />
+            <stop offset="0%" stopColor={accent} stopOpacity="0.44" />
+            <stop offset="55%" stopColor={accent} stopOpacity="0.16" />
             <stop offset="100%" stopColor={accent} stopOpacity="0" />
           </radialGradient>
         </defs>
@@ -546,7 +544,7 @@ function TubitakUavFrame({ compact }: { compact: boolean }) {
         </g>
 
         <g fontFamily="JetBrains Mono, monospace" fontSize="11">
-          <rect x="24" y="24" width="166" height="58" rx="8" fill={isDark ? '#211d19' : '#fffdf9'} stroke={grid} />
+          <rect x="24" y="24" width="166" height="58" rx="8" fill="#241f1b" stroke={grid} />
           <line x1="38" y1="45" x2="60" y2="45" stroke={accent} strokeWidth="3" strokeLinecap="round" />
           <text x="68" y="49" fill={ink}>EKF + PPO path</text>
           <line x1="38" y1="65" x2="60" y2="65" stroke={muted} strokeWidth="1.5" strokeDasharray="3 4" />
@@ -569,14 +567,12 @@ function TubitakUavFrame({ compact }: { compact: boolean }) {
 }
 
 function TrueEchoFrame({ compact }: { compact: boolean }) {
-  const { theme } = useTheme();
-  const isDark = theme === 'dark';
-
-  const bg = isDark ? '#181512' : '#efe9de';
-  const grid = isDark ? 'rgba(245,239,230,0.08)' : 'rgba(25,23,20,0.09)';
-  const ink = isDark ? '#f5efe6' : '#191714';
-  const muted = isDark ? 'rgba(245,239,230,0.52)' : 'rgba(25,23,20,0.52)';
-  const accent = isDark ? '#e46d43' : '#b8472a';
+  // Always styled as a crisp obsidian acoustic monitor viewport in both themes
+  const bg = '#1A1613';
+  const grid = 'rgba(245,239,230,0.085)';
+  const ink = '#f5efe6';
+  const muted = 'rgba(245,239,230,0.52)';
+  const accent = '#e46d43';
 
   const bars = [
     18, 26, 22, 14, 30, 48, 24, 16, 20, 38, 72, 92, 60, 28, 18, 22, 34, 24, 16, 20, 56, 84, 98, 66,
@@ -588,14 +584,14 @@ function TrueEchoFrame({ compact }: { compact: boolean }) {
       className={`relative w-full overflow-hidden rounded-xl border ${compact ? 'aspect-[16/10]' : 'aspect-[16/9]'}`}
       style={{
         backgroundColor: bg,
-        borderColor: isDark ? 'rgba(245,239,230,0.11)' : 'rgba(25,23,20,0.11)',
+        borderColor: 'rgba(23,20,17,0.22)',
       }}
       aria-hidden="true"
     >
       <svg viewBox="0 0 640 360" className="h-full w-full">
         <defs>
           <radialGradient id="echoGlow" cx="64%" cy="50%" r="28%">
-            <stop offset="0%" stopColor={accent} stopOpacity={isDark ? '0.26' : '0.18'} />
+            <stop offset="0%" stopColor={accent} stopOpacity="0.3" />
             <stop offset="100%" stopColor={accent} stopOpacity="0" />
           </radialGradient>
         </defs>
@@ -629,7 +625,7 @@ function TrueEchoFrame({ compact }: { compact: boolean }) {
         <line x1="36" y1="180" x2="604" y2="180" stroke={ink} strokeOpacity="0.24" strokeWidth="1" />
 
         <g fontFamily="JetBrains Mono, monospace" fontSize="11">
-          <rect x="24" y="24" width="194" height="36" rx="8" fill={isDark ? '#211d19' : '#fffdf9'} stroke={grid} />
+          <rect x="24" y="24" width="194" height="36" rx="8" fill="#241f1b" stroke={grid} />
           <circle cx="42" cy="42" r="4" fill={accent} />
           <text x="54" y="46" fill={ink}>Candidate signal burst</text>
         </g>
